@@ -44,6 +44,7 @@ GameObject:
   - component: {fileID: 1166805766239649602}
   - component: {fileID: 3652770336926916648}
   - component: {fileID: 3506688691352258289}
+  - component: {fileID: 9072496605370450004}
   m_Layer: 0
   m_Name: Flame
   m_TagString: Untagged
@@ -147,6 +148,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &9072496605370450004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3900913874120465494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5947ddb80cc5e741a423081539c041b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Billboard
 --- !u!1001 &5114118348827790538
 PrefabInstance:
   m_ObjectHideFlags: 0

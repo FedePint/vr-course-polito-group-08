@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5166499181959338390}
   - component: {fileID: 4965010388652005613}
   - component: {fileID: 6263126526403030982}
+  - component: {fileID: 911943350237414710}
   m_Layer: 0
   m_Name: Coin_yellow
   m_TagString: Untagged
@@ -114,3 +115,15 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &911943350237414710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512745664903412247}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5947ddb80cc5e741a423081539c041b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Billboard
