@@ -45,6 +45,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Flame
       objectReference: {fileID: 0}
+    - target: {fileID: -6478401000113048104, guid: 712a4b967df1ed24192070150900a177, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6478401000113048104, guid: 712a4b967df1ed24192070150900a177, type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6478401000113048104, guid: 712a4b967df1ed24192070150900a177, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f00969f910ec32418fb463f8b74322d, type: 2}
     - target: {fileID: -5605254791207708956, guid: 712a4b967df1ed24192070150900a177, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -141,9 +153,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db557317623d7734ba71f915a6b831f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlameFlicker
-  speed: 6
-  heightAmount: 0.14
-  widthAmount: 0.06
+  minGain: 0.72
+  maxGain: 1.45
+  flickerSpeed: 7.5
+  fallbackEmissionColor: {r: 0.10196078, g: 0.31718317, b: 1, a: 0.16470589}
 --- !u!4 &2411405040746977707 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -5605254791207708956, guid: 712a4b967df1ed24192070150900a177, type: 3}
