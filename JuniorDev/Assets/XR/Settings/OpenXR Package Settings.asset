@@ -191,7 +191,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b7365b139f7aec43b23d26b7a48b5a6, type: 3}
   m_Name: MetaQuestTouchPlusControllerProfile Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MetaQuestTouchPlusControllerProfile
-  m_enabled: 1
+  m_enabled: 0
   nameUi: Meta Quest Touch Plus Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.metaquestplus
@@ -420,27 +420,27 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: 7191594834634537482}
-  - {fileID: -7003795873464886856}
-  - {fileID: -3790984736781629636}
-  - {fileID: -5258704011957049130}
-  - {fileID: 1757660986598846809}
   - {fileID: 3011338959978760207}
-  - {fileID: 7529661946347224392}
-  - {fileID: 175328793325019796}
-  - {fileID: 8918104088186034635}
-  - {fileID: -8471643668662771933}
-  - {fileID: 6620244209974326239}
-  - {fileID: -7264348525111416286}
-  - {fileID: -5784687569367295346}
+  - {fileID: -3790984736781629636}
   - {fileID: -3538147205810466130}
-  - {fileID: -831420019465528730}
-  - {fileID: -2847431911711201389}
-  - {fileID: 5983516199452240251}
+  - {fileID: 6620244209974326239}
   - {fileID: -1528717919712056025}
+  - {fileID: 7529661946347224392}
   - {fileID: -4758973508794177639}
-  - {fileID: 9164644473156260268}
+  - {fileID: -7264348525111416286}
   - {fileID: -1159904032641249306}
+  - {fileID: 1757660986598846809}
+  - {fileID: 8918104088186034635}
+  - {fileID: -2847431911711201389}
+  - {fileID: 175328793325019796}
+  - {fileID: -8471643668662771933}
+  - {fileID: 9164644473156260268}
+  - {fileID: -7003795873464886856}
+  - {fileID: 5983516199452240251}
+  - {fileID: -5258704011957049130}
+  - {fileID: 7191594834634537482}
+  - {fileID: -831420019465528730}
+  - {fileID: -5784687569367295346}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
