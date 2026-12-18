@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: f8602f9f33cb22b4c95f9721873f3842, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: ca9b07ed85b0a4e49a7be2ee76777177, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 5a4f6a7effb0e9f4396545389304c5e0, type: 2}
 --- !u!196 &4
 NavMeshSettings:
