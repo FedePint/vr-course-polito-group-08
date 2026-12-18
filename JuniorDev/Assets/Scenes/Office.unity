@@ -1868,7 +1868,7 @@ MonoBehaviour:
   startOn: 0
   toggleAction: {fileID: -3599823989380923159, guid: b6d5c44ebe3244b7692e81ae8265eb22, type: 3}
   grabInteractable: {fileID: 1250028650}
-  requireHeldToToggle: 1
+  requireHeldToToggle: 0
 --- !u!114 &1250028650
 MonoBehaviour:
   m_ObjectHideFlags: 0
