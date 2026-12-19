@@ -1763,15 +1763,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.174
+      value: 0.406
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.104
+      value: 1.772
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.416
+      value: 0.208
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1807,7 +1807,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1487374563}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
       insertIndex: -1
@@ -2022,7 +2025,7 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 1
+  m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 0
@@ -2048,6 +2051,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.05, y: 0.17, z: 0.07}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1250028653 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 330d1026757f2e14ebf2f2a2197acfd6, type: 3}
+  m_PrefabInstance: {fileID: 1250028646}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1265672119 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9152363913774390056, guid: aa00cc84bbab0f34281d9a5bff21a9d6, type: 3}
@@ -2627,6 +2635,107 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!1 &1487374562
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1487374563}
+  - component: {fileID: 1487374565}
+  - component: {fileID: 1487374564}
+  m_Layer: 0
+  m_Name: UITablotDoc
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1487374563
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1487374562}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0.70422286, z: -0, w: 0.709979}
+  m_LocalPosition: {x: 0.015, y: 0, z: 0.346}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1250028653}
+  m_LocalEulerAnglesHint: {x: 0, y: -89.534, z: 0}
+--- !u!114 &1487374564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1487374562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 400176297540d5b409b3c7f2485b64a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TabletUIController
+  parameter1:
+    title: Parametro 1
+    description: Modifica il primo parametro del mondo di gioco.
+    unit: 
+    minValue: 0
+    maxValue: 10
+    defaultValue: 5
+    valueFormat: F2
+  parameter2:
+    title: Parametro 2
+    description: Modifica il secondo parametro del mondo di gioco.
+    unit: 
+    minValue: 0
+    maxValue: 10
+    defaultValue: 5
+    valueFormat: F2
+  parameter3:
+    title: Parametro 3
+    description: Modifica il terzo parametro del mondo di gioco.
+    unit: 
+    minValue: 0
+    maxValue: 10
+    defaultValue: 5
+    valueFormat: F2
+  onSlider1Changed:
+    m_PersistentCalls:
+      m_Calls: []
+  onSlider2Changed:
+    m_PersistentCalls:
+      m_Calls: []
+  onSlider3Changed:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1487374565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1487374562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.UIElements.UIDocument
+  m_PanelSettings: {fileID: 11400000, guid: 42125cdeb39f6664bb8d9c73d419af36, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: d5e9d28b31f138d4a99fd84fa29ba885, type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
 --- !u!1 &1638765089 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 694734497140694546, guid: aa00cc84bbab0f34281d9a5bff21a9d6, type: 3}
