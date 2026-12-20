@@ -220,6 +220,68 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 595ce4a640f966e4ba4d69ca16d81d31, type: 3}
   m_PrefabInstance: {fileID: 15172185}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &59028937
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 258205737}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -73.717995
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.028740406
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.32155037
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454315
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454312
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+      propertyPath: m_Name
+      value: PeachCastle1F_JRBPainting
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+--- !u!4 &59028938 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2ac14a3666c46b749a0d42e35d0f8402, type: 3}
+  m_PrefabInstance: {fileID: 59028937}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &60486099
 GameObject:
   m_ObjectHideFlags: 0
@@ -1235,6 +1297,7 @@ Transform:
   - {fileID: 1757344549}
   - {fileID: 364796836}
   - {fileID: 1774659707}
+  - {fileID: 59028938}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &288831537
@@ -5328,6 +5391,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7029483449009966383, guid: 40ede622a03db6b4fbbeeaa4e9e1fde7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7029483449009966383, guid: 40ede622a03db6b4fbbeeaa4e9e1fde7, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -5398,6 +5465,10 @@ PrefabInstance:
     - target: {fileID: 8812425195875144707, guid: 40ede622a03db6b4fbbeeaa4e9e1fde7, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 9001469014745084876, guid: 40ede622a03db6b4fbbeeaa4e9e1fde7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9001469014745084876, guid: 40ede622a03db6b4fbbeeaa4e9e1fde7, type: 3}
       propertyPath: m_StaticEditorFlags

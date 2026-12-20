@@ -3,7 +3,27 @@ guid: 2ac14a3666c46b749a0d42e35d0f8402
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat1.004
+    second: {fileID: 2100000, guid: f0059fa033ef75c4cb3d7d41f3842f8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat2.004
+    second: {fileID: 2100000, guid: fd121a449a8aa1f409750fdfc178c940, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tex_7010800
+    second: {fileID: 2800000, guid: d646144a004ef9743b147e0a87b061c8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tex_7011800
+    second: {fileID: 2800000, guid: 5cb513b50bcc26f4eb6d43bf4283c85a, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
