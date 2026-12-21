@@ -1,0 +1,126 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="StyleTablot.uss" />
+
+    <ui:VisualElement name="tablet-root" class="tablet-root">
+        <!-- Cornice olografica (non intercetta i click) -->
+        <ui:VisualElement class="holo-corner holo-corner-tl" picking-mode="Ignore" />
+        <ui:VisualElement class="holo-corner holo-corner-tr" picking-mode="Ignore" />
+        <ui:VisualElement class="holo-corner holo-corner-bl" picking-mode="Ignore" />
+        <ui:VisualElement class="holo-corner holo-corner-br" picking-mode="Ignore" />
+        <ui:VisualElement class="holo-top-line" picking-mode="Ignore" />
+
+        <!-- Barra di navigazione superiore -->
+        <ui:VisualElement name="navbar" class="navbar">
+            <ui:VisualElement class="brand-group">
+                <ui:VisualElement class="status-dot" />
+                <ui:Label text="JUNIOR DEV" class="brand-title" />
+                <ui:Label text="HOLO-DEBUGGER v1.0" class="brand-tag" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="nav-actions">
+                <ui:Button name="btn-nav-home" text="Home" class="nav-btn active" />
+                <ui:Button name="btn-nav-tools" text="Tools" class="nav-btn" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Area contenuti -->
+        <ui:VisualElement name="content-area" class="content-area">
+            <!-- PAGINA 1: HOME -->
+            <ui:VisualElement name="page-home" class="page page-home">
+                <ui:VisualElement class="hero-panel">
+                    <ui:Label text="// PROIEZIONE DIAGNOSTICA ATTIVA" class="eyebrow-label" />
+                    <ui:Label text="Benvenuto, Junior Dev" class="page-title" />
+                    <ui:Label text="Usa questa interfaccia olografica per ispezionare e modificare in tempo reale i parametri del mondo di gioco e correggere i bug della scena." class="page-subtitle" />
+                    <ui:Button name="btn-open-tools" text="Apri Tools" class="primary-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="status-row">
+                    <ui:VisualElement class="status-card">
+                        <ui:Label text="STATO CONNESSIONE" class="status-card-label" />
+                        <ui:Label text="ENGINE LIVE" class="status-card-value status-ok" />
+                        <ui:Label text="Modifiche applicate istantaneamente" class="status-card-desc" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="status-card">
+                        <ui:Label text="MODALITÀ" class="status-card-label" />
+                        <ui:Label text="BUG FIXING" class="status-card-value status-accent" />
+                        <ui:Label text="Override parametri runtime attivo" class="status-card-desc" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="status-card status-card-last">
+                        <ui:Label text="CONTROLLI ATTIVI" class="status-card-label" />
+                        <ui:Label text="3 PARAMETRI" class="status-card-value" />
+                        <ui:Label name="lbl-home-summary" text="Pronto per la calibrazione" class="status-card-desc" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- PAGINA 2: TOOLS (3 SLIDER) -->
+            <ui:VisualElement name="page-tools" class="page hidden">
+                <ui:VisualElement class="tools-header">
+                    <ui:VisualElement class="tools-header-text">
+                        <ui:Label text="// WORLD PARAMETERS OVERRIDE" class="eyebrow-label" />
+                        <ui:Label text="Tools di Debug" class="page-title" />
+                        <ui:Label text="Regola gli slider per modificare i parametri del mondo e risolvere i bug." class="page-subtitle-compact" />
+                    </ui:VisualElement>
+                    <ui:Button name="btn-reset-sliders" text="Reset Default" class="secondary-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="sliders-container">
+                    <!-- SLIDER 1 -->
+                    <ui:VisualElement name="slider-card-1" class="slider-card">
+                        <ui:VisualElement class="slider-card-header">
+                            <ui:VisualElement class="slider-info">
+                                <ui:Label name="lbl-slider-1-title" text="Parametro 1" class="slider-title" />
+                                <ui:Label name="lbl-slider-1-desc" text="Regola il primo parametro del mondo di gioco." class="slider-desc" />
+                            </ui:VisualElement>
+                            <ui:Label name="lbl-slider-1-value" text="0.50" class="slider-value-badge" />
+                        </ui:VisualElement>
+                        <ui:Slider name="slider-param-1" low-value="0" high-value="1" value="0.5" class="dev-slider" />
+                        <ui:VisualElement class="slider-bounds">
+                            <ui:Label name="lbl-slider-1-min" text="0.0" class="slider-bound-label" />
+                            <ui:Label name="lbl-slider-1-max" text="1.0" class="slider-bound-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- SLIDER 2 -->
+                    <ui:VisualElement name="slider-card-2" class="slider-card">
+                        <ui:VisualElement class="slider-card-header">
+                            <ui:VisualElement class="slider-info">
+                                <ui:Label name="lbl-slider-2-title" text="Parametro 2" class="slider-title" />
+                                <ui:Label name="lbl-slider-2-desc" text="Regola il secondo parametro del mondo di gioco." class="slider-desc" />
+                            </ui:VisualElement>
+                            <ui:Label name="lbl-slider-2-value" text="0.50" class="slider-value-badge" />
+                        </ui:VisualElement>
+                        <ui:Slider name="slider-param-2" low-value="0" high-value="1" value="0.5" class="dev-slider" />
+                        <ui:VisualElement class="slider-bounds">
+                            <ui:Label name="lbl-slider-2-min" text="0.0" class="slider-bound-label" />
+                            <ui:Label name="lbl-slider-2-max" text="1.0" class="slider-bound-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- SLIDER 3 -->
+                    <ui:VisualElement name="slider-card-3" class="slider-card slider-card-last">
+                        <ui:VisualElement class="slider-card-header">
+                            <ui:VisualElement class="slider-info">
+                                <ui:Label name="lbl-slider-3-title" text="Parametro 3" class="slider-title" />
+                                <ui:Label name="lbl-slider-3-desc" text="Regola il terzo parametro del mondo di gioco." class="slider-desc" />
+                            </ui:VisualElement>
+                            <ui:Label name="lbl-slider-3-value" text="0.50" class="slider-value-badge" />
+                        </ui:VisualElement>
+                        <ui:Slider name="slider-param-3" low-value="0" high-value="1" value="0.5" class="dev-slider" />
+                        <ui:VisualElement class="slider-bounds">
+                            <ui:Label name="lbl-slider-3-min" text="0.0" class="slider-bound-label" />
+                            <ui:Label name="lbl-slider-3-max" text="1.0" class="slider-bound-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Barra emettitore inferiore (ancoraggio proiezione olografica) -->
+        <ui:VisualElement class="holo-emitter-bar" picking-mode="Ignore">
+            <ui:VisualElement class="holo-emitter-core" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
