@@ -1,8 +1,4 @@
 ﻿<Solution>
-<<<<<<< HEAD
-=======
-  <Project Path="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj" />
->>>>>>> dev
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj" />
