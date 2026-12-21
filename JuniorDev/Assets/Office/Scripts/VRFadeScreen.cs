@@ -48,6 +48,13 @@ public class VRFadeScreen : MonoBehaviour
         gameObject.SetActive(false);
     }
 
+    public void WakeUpInstant()
+    {
+        StopAllCoroutines();
+        SetAlpha(0f);
+        gameObject.SetActive(false);
+    }
+
     public void FadeToBlack(float duration = 1f)
     {
         gameObject.SetActive(true);
