@@ -1,0 +1,28 @@
+AUDIO CREDITS - Gruppo 8, Virtual Reality 2026/27, Politecnico di Torino
+Tutti i suoni da Freesound (freesound.org). Download: dicembre 2026.
+Formato: file nel progetto | titolo originale | autore | licenza | link
+
+=== SFX ===
+sfx_ceramic_grab.wav | MugClinks.wav (estratto) | sidequesting | CC0 | https://freesound.org/people/sidequesting/sounds/547489/
+sfx_ceramic_impact.wav | Ceramic Cup Hit.wav | johnnydekk | CC0 | https://freesound.org/people/johnnydekk/sounds/615308/
+sfx_book_grab.wav | PickupBook3.wav | jomse | CC BY 4.0 | https://freesound.org/people/jomse/sounds/428664/
+sfx_book_impact.wav | Book Spine Drop.wav (estratto) | Gobby12 | CC BY-NC 4.0 | https://freesound.org/people/Gobby12/sounds/490886/
+sfx_device_grab_01.wav, sfx_device_grab_02.wav | Foley_Phone_Old_PickUp_HangUp_Mono.wav (estratti) | Nox_Sound | CC0 | https://freesound.org/people/Nox_Sound/sounds/559475/
+sfx_device_impact_01.wav, sfx_device_impact_02.wav | Item Dropped Onto Wooden Table (estratti) | DustyWind | CC0 | https://freesound.org/people/DustyWind/sounds/700987/
+sfx_paper_grab.wav | PostIt1.wav | jomse | CC BY 4.0 | https://freesound.org/people/jomse/sounds/428652/
+sfx_paper_impact.wav | 55_Coger_Foto.wav (Sliding Paper) | Atrius1 | CC0 | https://freesound.org/people/Atrius1/sounds/470189/
+sfx_tablet_on.wav | Hologram Panel Open - Optical Phase | oddwaveaudio | CC0 | https://freesound.org/people/oddwaveaudio/sounds/886117/
+sfx_tablet_off.wav | Hologram Panel Close - Optical Phase | oddwaveaudio | CC0 | https://freesound.org/people/oddwaveaudio/sounds/886118/
+sfx_hover_tick.wav | Futuristic HUD Hover Tick - Clean Minimal | oddwaveaudio | CC0 | https://freesound.org/people/oddwaveaudio/sounds/886114/
+sfx_button_click.wav | (estratto) | michaelkoehler | CC BY 4.0 | https://freesound.org/people/michaelkoehler/sounds/219015/
+sfx_coffee_brew.wav | expresso machine.wav | Jorge_M_Rodrigues | CC BY-NC 4.0 | https://freesound.org/people/Jorge_M_Rodrigues/sounds/626135/
+sfx_wakeup.wav | Deep Inhale & Exhale 1.wav | EverydayEldritch | CC0 | https://freesound.org/people/EverydayEldritch/sounds/615047/
+
+=== AMBIENCE ===
+amb_office_roomtone.wav | room-tone calm 9pm 141209_0470.flac (estratto di 90 s, reso loop) | klankbeeld | CC BY 4.0 | https://freesound.org/people/klankbeeld/sounds/257351/
+amb_lamp_hum.wav | ELECMisc-INT_NOISES-Electrical Hums And Crackles Of A Light Fixture With A Loose Light Bulb (reso loop, mono) | YouMightLikeThis | CC0 | https://freesound.org/people/YouMightLikeThis/sounds/814061/
+
+=== MUSIC ===
+mus_intro.wav | Broken Retro Commercial Radio Loop - Post-Apocalyptic Speaker 02 108 BPM | TommasoMotteran | CC BY 4.0 | https://freesound.org/people/TommasoMotteran/sounds/861337/
+
+Le licenze CC BY-NC consentono solo uso non commerciale: progetto universitario, nessun uso commerciale.
