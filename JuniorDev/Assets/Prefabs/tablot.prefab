@@ -69,6 +69,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 400176297540d5b409b3c7f2485b64a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TabletUIController
+  previewSampleOnStart: 0
+  sampleElementName: TOAD
+  sampleElementStatus: STRUGGLING
+  sampleElementIcon: {fileID: 0}
+  sampleDetectedBugs:
+  - ERR_01 // GRAVITY DRIFT
+  - ERR_02 // SPEED TOO LOW
+  - ERR_03 // SCALE DESYNC
   parameter1:
     title: Parametro 1
     description: Modifica il primo parametro del mondo di gioco.

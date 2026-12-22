@@ -2,125 +2,162 @@
     <Style src="StyleTablot.uss" />
 
     <ui:VisualElement name="tablet-root" class="tablet-root">
-        <!-- Cornice olografica (non intercetta i click) -->
+        <!-- Angolari HUD poligonali (non intercettano i click) -->
         <ui:VisualElement class="holo-corner holo-corner-tl" picking-mode="Ignore" />
         <ui:VisualElement class="holo-corner holo-corner-tr" picking-mode="Ignore" />
         <ui:VisualElement class="holo-corner holo-corner-bl" picking-mode="Ignore" />
         <ui:VisualElement class="holo-corner holo-corner-br" picking-mode="Ignore" />
-        <ui:VisualElement class="holo-top-line" picking-mode="Ignore" />
 
         <!-- Barra di navigazione superiore -->
         <ui:VisualElement name="navbar" class="navbar">
             <ui:VisualElement class="brand-group">
                 <ui:VisualElement class="status-dot" />
                 <ui:Label text="JUNIOR DEV" class="brand-title" />
-                <ui:Label text="HOLO-DEBUGGER v1.0" class="brand-tag" />
+                <ui:Label text="DEV CONSOLE v6.7" class="brand-tag" />
             </ui:VisualElement>
 
-            <ui:VisualElement class="nav-actions">
-                <ui:Button name="btn-nav-home" text="Home" class="nav-btn active" />
-                <ui:Button name="btn-nav-tools" text="Tools" class="nav-btn" />
+            <ui:VisualElement class="nav-right-group">
+                <ui:Label text="// PAGE SELECTION" class="nav-eyebrow" />
+                <ui:VisualElement class="nav-actions">
+                    <ui:Button name="btn-nav-home" text="HOME" class="nav-btn active" />
+                    <ui:Button name="btn-nav-tools" text="TOOLS" class="nav-btn" />
+                </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
 
         <!-- Area contenuti -->
         <ui:VisualElement name="content-area" class="content-area">
-            <!-- PAGINA 1: HOME -->
+            <!-- PAGINA 1: HOME (Frame 1) -->
             <ui:VisualElement name="page-home" class="page page-home">
+                <!-- Hero Card -->
                 <ui:VisualElement class="hero-panel">
-                    <ui:Label text="// PROIEZIONE DIAGNOSTICA ATTIVA" class="eyebrow-label" />
-                    <ui:Label text="Benvenuto, Junior Dev" class="page-title" />
-                    <ui:Label text="Usa questa interfaccia olografica per ispezionare e modificare in tempo reale i parametri del mondo di gioco e correggere i bug della scena." class="page-subtitle" />
-                    <ui:Button name="btn-open-tools" text="Apri Tools" class="primary-btn" />
+                    <ui:VisualElement class="hero-text-group">
+                        <ui:Label text="// DIAGNOSTIC ACTIVATED" class="eyebrow-label" />
+                        <ui:Label text="Welcome back, Junior Dev" class="page-title" />
+                        <ui:Label text="Use this interface to inspect and modify game parameters in real-time" class="page-subtitle" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="hero-cta-group">
+                        <ui:Label text="// START DEBUGGING" class="cta-eyebrow" />
+                        <ui:Button name="btn-open-tools" text="OPEN TOOLS" class="primary-btn" />
+                    </ui:VisualElement>
                 </ui:VisualElement>
 
+                <!-- 3 Status Cards -->
                 <ui:VisualElement class="status-row">
                     <ui:VisualElement class="status-card">
-                        <ui:Label text="STATO CONNESSIONE" class="status-card-label" />
+                        <ui:VisualElement class="status-card-top">
+                            <ui:Label text="// CONNECTION STATUS" class="status-card-label" />
+                            <ui:VisualElement class="status-hex status-hex-ok" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="status-accent-line status-line-ok" />
                         <ui:Label text="ENGINE LIVE" class="status-card-value status-ok" />
-                        <ui:Label text="Modifiche applicate istantaneamente" class="status-card-desc" />
+                        <ui:Label text="Changes applied instantly" class="status-card-desc" />
                     </ui:VisualElement>
 
                     <ui:VisualElement class="status-card">
-                        <ui:Label text="MODALITÀ" class="status-card-label" />
-                        <ui:Label text="BUG FIXING" class="status-card-value status-accent" />
-                        <ui:Label text="Override parametri runtime attivo" class="status-card-desc" />
+                        <ui:VisualElement class="status-card-top">
+                            <ui:Label text="// CURRENT MODE" class="status-card-label" />
+                            <ui:VisualElement class="status-hex status-hex-special" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="status-accent-line status-line-special" />
+                        <ui:Label text="BUG FIXING" class="status-card-value status-special" />
+                        <ui:Label text="Runtime parameter override active" class="status-card-desc" />
                     </ui:VisualElement>
 
                     <ui:VisualElement class="status-card status-card-last">
-                        <ui:Label text="CONTROLLI ATTIVI" class="status-card-label" />
-                        <ui:Label text="3 PARAMETRI" class="status-card-value" />
-                        <ui:Label name="lbl-home-summary" text="Pronto per la calibrazione" class="status-card-desc" />
+                        <ui:VisualElement class="status-card-top">
+                            <ui:Label text="// ACTIVE CONTROLS" class="status-card-label" />
+                            <ui:VisualElement class="status-hex status-hex-accent" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="status-accent-line status-line-accent" />
+                        <ui:Label name="lbl-home-param-count" text="0 PARAMETERS" class="status-card-value" />
+                        <ui:Label name="lbl-home-summary" text="Select an object in scene" class="status-card-desc" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- System Quick Controls Card -->
+                <ui:VisualElement class="quick-system-card">
+                    <ui:Label text="// SYSTEM QUICK CONTROLS" class="quick-eyebrow" />
+                    <ui:VisualElement class="quick-row">
+                        <!-- 1. Power (dimmed / soon) -->
+                        <ui:VisualElement class="quick-item quick-item-dimmed">
+                            <ui:Button name="btn-quick-power" text="POWER" class="quick-btn quick-btn-disabled" />
+                            <ui:VisualElement class="quick-info">
+                                <ui:VisualElement class="quick-title-row">
+                                    <ui:Label text="CLOSE / POWER" class="quick-title quick-title-dimmed" />
+                                    <ui:Label text="SOON" class="soon-badge" />
+                                </ui:VisualElement>
+                                <ui:Label text="Toggle tablet screen power" class="quick-desc" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <!-- 2. Master Audio -->
+                        <ui:VisualElement class="quick-item">
+                            <ui:Button name="btn-quick-audio" text="SOUND: ON" class="quick-btn quick-btn-success" />
+                            <ui:VisualElement class="quick-info">
+                                <ui:Label text="MASTER AUDIO" class="quick-title" />
+                                <ui:Label text="Toggle game sound &amp; SFX" class="quick-desc" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <!-- 3. Pause Game -->
+                        <ui:VisualElement class="quick-item quick-item-last">
+                            <ui:Button name="btn-quick-pause" text="PAUSE" class="quick-btn quick-btn-warning" />
+                            <ui:VisualElement class="quick-info">
+                                <ui:Label text="PAUSE GAME" class="quick-title" />
+                                <ui:Label text="Freeze active simulation" class="quick-desc" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
                     </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>
 
-            <!-- PAGINA 2: TOOLS (3 SLIDER) -->
-            <ui:VisualElement name="page-tools" class="page hidden">
-                <ui:VisualElement class="tools-header">
-                    <ui:VisualElement class="tools-header-text">
-                        <ui:Label text="// WORLD PARAMETERS OVERRIDE" class="eyebrow-label" />
-                        <ui:Label text="Tools di Debug" class="page-title" />
-                        <ui:Label text="Regola gli slider per modificare i parametri del mondo e risolvere i bug." class="page-subtitle-compact" />
-                    </ui:VisualElement>
-                    <ui:Button name="btn-reset-sliders" text="Reset Default" class="secondary-btn" />
+            <!-- PAGINA 2: TOOLS (Frame 2 - Empty State & Selected Element State) -->
+            <ui:VisualElement name="page-tools" class="page page-tools hidden">
+                <!-- STATO 1: Nessun oggetto selezionato -->
+                <ui:VisualElement name="tools-empty-state" class="tools-empty-state">
+                    <ui:Label name="lbl-tools-empty" text="Select an object to view parameters" class="tools-empty-label" />
                 </ui:VisualElement>
 
-                <ui:VisualElement class="sliders-container">
-                    <!-- SLIDER 1 -->
-                    <ui:VisualElement name="slider-card-1" class="slider-card">
-                        <ui:VisualElement class="slider-card-header">
-                            <ui:VisualElement class="slider-info">
-                                <ui:Label name="lbl-slider-1-title" text="Parametro 1" class="slider-title" />
-                                <ui:Label name="lbl-slider-1-desc" text="Regola il primo parametro del mondo di gioco." class="slider-desc" />
+                <!-- STATO 2: Oggetto selezionato con parametri dinamici -->
+                <ui:VisualElement name="tools-selected-state" class="tools-selected-state hidden">
+                    <!-- Header Elemento Selezionato -->
+                    <ui:VisualElement name="tools-element-header" class="tools-element-header">
+                        <ui:VisualElement class="element-left-group">
+                            <ui:VisualElement name="element-preview-box" class="element-preview-box">
+                                <ui:VisualElement name="element-preview-icon" class="element-preview-icon" />
                             </ui:VisualElement>
-                            <ui:Label name="lbl-slider-1-value" text="0.50" class="slider-value-badge" />
+                            <ui:VisualElement class="element-title-col">
+                                <ui:Label text="// ELEMENT SELECTED" class="eyebrow-label" />
+                                <ui:Label name="lbl-element-name" text="OBJECT" class="element-name-label" />
+                            </ui:VisualElement>
                         </ui:VisualElement>
-                        <ui:Slider name="slider-param-1" low-value="0" high-value="1" value="0.5" class="dev-slider" />
-                        <ui:VisualElement class="slider-bounds">
-                            <ui:Label name="lbl-slider-1-min" text="0.0" class="slider-bound-label" />
-                            <ui:Label name="lbl-slider-1-max" text="1.0" class="slider-bound-label" />
+
+                        <ui:VisualElement name="element-diagnostics-group" class="element-diagnostics-group">
+                            <ui:VisualElement name="element-status-pill" class="element-status-pill">
+                                <ui:VisualElement class="status-pill-hex" />
+                                <ui:Label name="lbl-element-status" text="STRUGGLING" class="status-pill-text" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="element-bugs-group" class="element-bugs-group">
+                                <ui:Label name="lbl-bugs-header" text="// DETECTED BUGS (0)" class="bugs-eyebrow" />
+                                <ui:VisualElement name="bugs-row" class="bugs-row" />
+                            </ui:VisualElement>
                         </ui:VisualElement>
+
+                        <ui:Button name="btn-reset-sliders" text="RESET DEFAULT" class="secondary-btn" />
                     </ui:VisualElement>
 
-                    <!-- SLIDER 2 -->
-                    <ui:VisualElement name="slider-card-2" class="slider-card">
-                        <ui:VisualElement class="slider-card-header">
-                            <ui:VisualElement class="slider-info">
-                                <ui:Label name="lbl-slider-2-title" text="Parametro 2" class="slider-title" />
-                                <ui:Label name="lbl-slider-2-desc" text="Regola il secondo parametro del mondo di gioco." class="slider-desc" />
-                            </ui:VisualElement>
-                            <ui:Label name="lbl-slider-2-value" text="0.50" class="slider-value-badge" />
-                        </ui:VisualElement>
-                        <ui:Slider name="slider-param-2" low-value="0" high-value="1" value="0.5" class="dev-slider" />
-                        <ui:VisualElement class="slider-bounds">
-                            <ui:Label name="lbl-slider-2-min" text="0.0" class="slider-bound-label" />
-                            <ui:Label name="lbl-slider-2-max" text="1.0" class="slider-bound-label" />
-                        </ui:VisualElement>
-                    </ui:VisualElement>
+                    <!-- Linea divisoria ciano -->
+                    <ui:VisualElement class="tools-divider-line" />
 
-                    <!-- SLIDER 3 -->
-                    <ui:VisualElement name="slider-card-3" class="slider-card slider-card-last">
-                        <ui:VisualElement class="slider-card-header">
-                            <ui:VisualElement class="slider-info">
-                                <ui:Label name="lbl-slider-3-title" text="Parametro 3" class="slider-title" />
-                                <ui:Label name="lbl-slider-3-desc" text="Regola il terzo parametro del mondo di gioco." class="slider-desc" />
-                            </ui:VisualElement>
-                            <ui:Label name="lbl-slider-3-value" text="0.50" class="slider-value-badge" />
-                        </ui:VisualElement>
-                        <ui:Slider name="slider-param-3" low-value="0" high-value="1" value="0.5" class="dev-slider" />
-                        <ui:VisualElement class="slider-bounds">
-                            <ui:Label name="lbl-slider-3-min" text="0.0" class="slider-bound-label" />
-                            <ui:Label name="lbl-slider-3-max" text="1.0" class="slider-bound-label" />
-                        </ui:VisualElement>
-                    </ui:VisualElement>
+                    <!-- Lista dinamica di Slider (popolata via codice da TabletUIController) -->
+                    <ui:ScrollView name="sliders-scroll" mode="Vertical" vertical-scroller-visibility="Auto" horizontal-scroller-visibility="Hidden" class="sliders-scroll">
+                        <ui:VisualElement name="sliders-container" class="sliders-container" />
+                    </ui:ScrollView>
                 </ui:VisualElement>
             </ui:VisualElement>
-        </ui:VisualElement>
-
-        <!-- Barra emettitore inferiore (ancoraggio proiezione olografica) -->
-        <ui:VisualElement class="holo-emitter-bar" picking-mode="Ignore">
-            <ui:VisualElement class="holo-emitter-core" picking-mode="Ignore" />
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>
